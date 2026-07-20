@@ -1,6 +1,6 @@
 {
   "name": "llm-typewriter",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Beautiful LLM streaming experiences for React — SSE streaming, typewriter animation, token counting, and prompt templates. Zero dependencies, tree-shakable, < 15kb gzipped.",
   "type": "module",
   "license": "MIT",
