@@ -12,7 +12,7 @@ Stream tokens from OpenAI, Anthropic, Groq, Gemini or your own backend, animate 
 [![license](https://img.shields.io/npm/l/@muhammad-suleman-ms/llm-typewriter.svg?color=%236c5ce7)](./LICENSE)
 [![stars](https://img.shields.io/github/stars/muhammad-suleman-ms/llm-typewriter?style=social)](https://github.com/muhammad-suleman-ms/llm-typewriter)
 
-[**Live Demo**](https://llm-typewriter.dev) · [**API Docs**](#-api-reference) · [**Examples**](./examples)
+[**API Docs**](#-api-reference) · [**Examples**](./examples)
 
 </div>
 
