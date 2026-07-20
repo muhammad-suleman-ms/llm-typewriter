@@ -100,7 +100,7 @@ export function usePromptTemplate(
   }, [messages]);
 
   const setVariables = useCallback((next: Partial<TemplateVariables>) => {
-    setVariablesState((prev) => ({ ...prev, ...next }));
+    setVariablesState((prev) => ({ ...prev, ...next }) as TemplateVariables);
   }, []);
 
   return {
