@@ -1,0 +1,84 @@
+{
+  "name": "llm-typewriter",
+  "version": "0.1.0",
+  "description": "Beautiful LLM streaming experiences for React — SSE streaming, typewriter animation, token counting, and prompt templates. Zero dependencies, tree-shakable, < 15kb gzipped.",
+  "type": "module",
+  "license": "MIT",
+  "author": "llm-typewriter contributors",
+  "homepage": "https://github.com/llm-typewriter/llm-typewriter#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/llm-typewriter/llm-typewriter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/llm-typewriter/llm-typewriter/issues"
+  },
+  "keywords": [
+    "react",
+    "llm",
+    "streaming",
+    "typewriter",
+    "openai",
+    "anthropic",
+    "groq",
+    "ai-chat",
+    "hooks",
+    "sse",
+    "token-counter"
+  ],
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "tsc --noEmit",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run clean && npm run typecheck && npm run test && npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "zod": "^3.23.0"
+  },
+  "peerDependenciesMeta": {
+    "zod": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.1.0",
+    "@types/react": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "@vitest/coverage-v8": "^2.1.8",
+    "jsdom": "^25.0.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "rimraf": "^6.0.1",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8",
+    "zod": "^3.24.1"
+  }
+}
