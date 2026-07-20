@@ -111,20 +111,9 @@ const PARSERS: Record<StreamProvider, StreamParser> = {
 export function useLLMStream<TBody = unknown>(
   options: UseLLMStreamOptions<TBody>,
 ): UseLLMStreamReturn {
-  const {
-    url,
-    method = 'POST',
-    headers,
-    body,
-    provider = 'auto',
-    parser,
-    autoStart = false,
-    onToken,
-    onComplete,
-    onError,
-    onAbort,
-    timeoutMs = 0,
-  } = options;
+  // Only `autoStart` is read at the top level; every other option is read
+  // through `optionsRef` inside the streaming loop so it never goes stale.
+  const { autoStart = false } = options;
 
   const [streamedText, setStreamedText] = useState('');
   const [fullResponse, setFullResponse] = useState('');
