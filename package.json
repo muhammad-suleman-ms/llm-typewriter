@@ -5,13 +5,13 @@
   "type": "module",
   "license": "MIT",
   "author": "llm-typewriter contributors",
-  "homepage": "https://github.com/llm-typewriter/llm-typewriter#readme",
+  "homepage": "https://github.com/muhammad-suleman-ms/llm-typewriter#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/llm-typewriter/llm-typewriter.git"
+    "url": "git+https://github.com/muhammad-suleman-ms/llm-typewriter.git"
   },
   "bugs": {
-    "url": "https://github.com/llm-typewriter/llm-typewriter/issues"
+    "url": "https://github.com/muhammad-suleman-ms/llm-typewriter/issues"
   },
   "keywords": [
     "react",
@@ -68,6 +68,7 @@
   },
   "devDependencies": {
     "@testing-library/react": "^16.1.0",
+    "@types/node": "^22.20.1",
     "@types/react": "^19.0.0",
     "@vitejs/plugin-react": "^4.3.4",
     "@vitest/coverage-v8": "^2.1.8",
