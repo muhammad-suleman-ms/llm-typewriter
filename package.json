@@ -1,5 +1,5 @@
 {
-  "name": "llm-typewriter",
+  "name": "@muhammad-suleman-ms/llm-typewriter",
   "version": "0.1.1",
   "description": "Beautiful LLM streaming experiences for React — SSE streaming, typewriter animation, token counting, and prompt templates. Zero dependencies, tree-shakable, < 15kb gzipped.",
   "type": "module",
@@ -27,6 +27,9 @@
     "token-counter"
   ],
   "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
