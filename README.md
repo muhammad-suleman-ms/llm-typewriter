@@ -6,13 +6,13 @@
 
 Stream tokens from OpenAI, Anthropic, Groq, Gemini or your own backend, animate them like ChatGPT/Claude, count tokens, estimate cost, and template prompts. Zero dependencies. Fully typed. Tree-shakable.
 
-[![npm version](https://img.shields.io/npm/v/llm-typewriter.svg?color=%230a7cff)](https://www.npmjs.com/package/llm-typewriter)
-[![npm downloads](https://img.shields.io/npm/dm/llm-typewriter.svg?color=%230a7cff)](https://www.npmjs.com/package/llm-typewriter)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/llm-typewriter?color=%2300b894)](https://bundlephobia.com/package/llm-typewriter)
-[![license](https://img.shields.io/npm/l/llm-typewriter.svg?color=%236c5ce7)](./LICENSE)
+[![npm version](https://img.shields.io/npm/v/@muhammad-suleman-ms/llm-typewriter.svg?color=%230a7cff)](https://www.npmjs.com/package/@muhammad-suleman-ms/llm-typewriter)
+[![npm downloads](https://img.shields.io/npm/dm/@muhammad-suleman-ms/llm-typewriter.svg?color=%230a7cff)](https://www.npmjs.com/package/@muhammad-suleman-ms/llm-typewriter)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/@muhammad-suleman-ms/llm-typewriter?color=%2300b894)](https://bundlephobia.com/package/@muhammad-suleman-ms/llm-typewriter)
+[![license](https://img.shields.io/npm/l/@muhammad-suleman-ms/llm-typewriter.svg?color=%236c5ce7)](./LICENSE)
 [![stars](https://img.shields.io/github/stars/muhammad-suleman-ms/llm-typewriter?style=social)](https://github.com/muhammad-suleman-ms/llm-typewriter)
 
-[**Live Demo**](https://llm-typewriter.dev) · [**API Docs**](#-api-reference) · [**Examples**](./examples)
+[**API Docs**](#-api-reference) · [**Examples**](./examples)
 
 </div>
 
@@ -32,11 +32,11 @@ Building a polished streaming chat UI usually means hand-rolling `fetch` + SSE p
 ## 📦 Installation
 
 ```bash
-npm install llm-typewriter
+npm install @muhammad-suleman-ms/llm-typewriter
 # or
-pnpm add llm-typewriter
+pnpm add @muhammad-suleman-ms/llm-typewriter
 # or
-yarn add llm-typewriter
+yarn add @muhammad-suleman-ms/llm-typewriter
 ```
 
 React 18 or 19 is the only required peer dependency. `zod` is an **optional** peer dependency, used only if you pass a schema to `usePromptTemplate`.
@@ -48,7 +48,7 @@ A complete streaming chat, animated like ChatGPT, with a live cost meter:
 ```tsx
 'use client';
 
-import { useLLMStream, useTypewriter, useTokenCounter } from 'llm-typewriter';
+import { useLLMStream, useTypewriter, useTokenCounter } from '@muhammad-suleman-ms/llm-typewriter';
 
 export function Chat() {
   const { streamedText, isStreaming, startStream, abortStream } = useLLMStream({
